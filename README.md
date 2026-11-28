@@ -12,10 +12,12 @@ DDD-friendly representation interfaces and value abstractions shared across Guic
 - Immutable-by-default patterns recommended for safety
 
 ## 📦 Install (Maven)
+
+Choose the format you need. For JSON, use:
 ```
 <dependency>
-  <groupId>com.guicedee</groupId>
-  <artifactId>guiced-representations</artifactId>
+  <groupId>guiced.net.representations</groupId>
+  <artifactId>json-representation</artifactId>
 </dependency>
 ```
 
