@@ -16,7 +16,7 @@ DDD-friendly representation interfaces and value abstractions shared across Guic
 Choose the format you need. For JSON, use:
 ```
 <dependency>
-  <groupId>guiced.net.representations</groupId>
+  <groupId>com.guicedee.representations</groupId>
   <artifactId>json-representation</artifactId>
 </dependency>
 ```
