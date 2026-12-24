@@ -21,6 +21,8 @@ Choose the format you need. For JSON, use:
 </dependency>
 ```
 
+JSON-B is opt-in. The JSON representation is Jackson-only by default. Applications that need Jakarta JSON-B declare Eclipse Yasson themselves; see [verification/jsonb](verification/jsonb/README.md) for the supported setup, the clean deployment check and the missing-provider behaviour.
+
 ## 🚀 Quick Example (Value Object)
 ```
 public record EmailAddress(String value) {
